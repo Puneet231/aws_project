@@ -4,6 +4,14 @@ pipeline {
     options {
     skipDefaultCheckout(true)
 }
+
+    parameters {
+        choice(
+            name: 'ENVIRONMENT', 
+            choices: ['dev', 'staging', 'prod'], 
+            description: 'Select the target environment'
+        )
+    }
         stages {
             stage ('git checkout') {
                 steps{
