@@ -1,9 +1,9 @@
-"vpc_cidr"  = "10.0.0.0/16"
+vpc_cidr  = "10.0.0.0/16"
  
 
-"environment" = "dev" 
+environment = "dev" 
 
-"project_name" = "web"
+project_name = "web"
 
 
-"region" = "us-east-1"
+region = "us-east-1"
